@@ -3795,3 +3795,58 @@ html {
         object-fit: cover !important;
     }
 }
+
+/* GALLERY & SECTION OVERLAP FIX */
+
+.gallery-section,
+.bridal-section,
+.visit-section,
+.contact-section,
+.site-footer {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    clear: both;
+}
+
+.gallery-grid {
+    min-width: 0;
+}
+
+.gallery-placeholder {
+    min-width: 0;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 230px 230px;
+    }
+
+    .gallery-large {
+        min-height: 480px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 15px;
+    }
+
+    .gallery-placeholder,
+    .gallery-large {
+        min-height: 240px;
+        grid-row: auto;
+    }
+}
+.gallery-item img {
+    width: 100% !important;
+    height: 100% !important;
+    display: block !important;
+    object-fit: cover !important;
+}
